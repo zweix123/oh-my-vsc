@@ -1,0 +1,19 @@
+package-lock.json
+  s_d3d9df76faeef1::t_7ccaa55e73f12a 1-1907
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612031156.54",
+  "base_commit_sha": "c3bd31761e28394c97bd26f29359873c02dc2296",
+  "prompts": {},
+  "sessions": {
+    "s_d3d9df76faeef1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f1b-c0a0-7a52-9e03-4487a3a09988",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhengweixin <zhengweixin@didiglobal.com>"
+    }
+  }
+}
