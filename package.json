@@ -1,0 +1,70 @@
+{
+    "name": "oh-my-vsc",
+    "displayName": "Oh My VSC",
+    "description": "A personal toolbox for Visual Studio Code.",
+    "version": "0.1.0",
+    "publisher": "oh-my-vsc",
+    "license": "MIT",
+    "private": true,
+    "engines": {
+        "vscode": "^1.74.0",
+        "node": ">=22.0.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "main": "./out/extension.js",
+    "files": [
+        "out/**/*.js",
+        "out/**/*.js.map",
+        "docs/**/*.md",
+        "README.md",
+        "LICENSE.txt"
+    ],
+    "activationEvents": [
+        "onLanguage:json",
+        "onStartupFinished"
+    ],
+    "contributes": {
+        "commands": [
+            {
+                "command": "oh-my-vsc.json.minify",
+                "title": "JSON: Minify",
+                "category": "Oh My VSC"
+            },
+            {
+                "command": "oh-my-vsc.json.escape",
+                "title": "JSON: Escape",
+                "category": "Oh My VSC"
+            },
+            {
+                "command": "oh-my-vsc.json.unescape",
+                "title": "JSON: Unescape",
+                "category": "Oh My VSC"
+            },
+            {
+                "command": "oh-my-vsc.path.copy",
+                "title": "Path: Copy Active File Path",
+                "category": "Oh My VSC"
+            },
+            {
+                "command": "oh-my-vsc.path.copyRelative",
+                "title": "Path: Copy Relative Path of Active File",
+                "category": "Oh My VSC"
+            }
+        ]
+    },
+    "scripts": {
+        "compile": "tsc -p .",
+        "watch": "tsc -p . --watch",
+        "test": "npm run compile && node --test",
+        "package": "vsce package --allow-missing-repository --no-rewrite-relative-links",
+        "vscode:prepublish": "node -e \"require('node:fs').rmSync('out', { recursive: true, force: true })\" && npm run compile"
+    },
+    "devDependencies": {
+        "@types/node": "^16.18.0",
+        "@types/vscode": "1.74.0",
+        "@vscode/vsce": "4.1.0",
+        "typescript": "~5.9.3"
+    }
+}
